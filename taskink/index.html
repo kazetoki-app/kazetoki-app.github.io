@@ -19,18 +19,20 @@
   <section class="taskink-hero">
     <h1>スマホのTODOを机の上に。</h1>
     <div class="taskink-badge">
-      <span class="icon">☑</span>
+      <img class="taskink-badge-icon" src="../assets/taskink-icon.png" alt="TaskInk アイコン">
       <span>TaskInk</span>
     </div>
-    <!-- 仮のモックアップ。実物の電子ペーパーが360度回転する動画に
-         差し替え予定。 -->
-    <div class="taskink-mock" aria-hidden="true">
-      <div class="mock-title">今月の目標<br>机の上から、習慣を変える。</div>
-      <div class="mock-row"><span class="date">11/03</span><span>企画書を作成する</span></div>
-      <div class="mock-row"><span class="date">11/13</span><span>資料を確認する</span></div>
-      <div class="mock-row"><span class="date">11/24</span><span>会議の準備</span></div>
-      <div class="mock-row"><span class="date">11/27</span><span>デザインを修正する</span></div>
-    </div>
+    <!-- 実機の電子ペーパーが回転する動画。装飾目的のみのため
+         aria-hiddenにし、音声もない(muted)ので字幕等は不要。 -->
+    <video
+      class="taskink-hero-video"
+      src="assets/hero.mp4"
+      autoplay
+      loop
+      muted
+      playsinline
+      aria-hidden="true"
+    ></video>
   </section>
 
   <!-- 「できること」の紹介。今は2つだが、今後増やす予定

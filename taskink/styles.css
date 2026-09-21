@@ -3,9 +3,9 @@
    白・黒・グレー中心の落ち着いた雰囲気にするため、アクセントカラーを
    無彩色に上書きするだけにとどめ、共通デザインの雰囲気は踏襲する。
 
-   ここにある電子ペーパー/スマホの図解はすべてCSSだけで組んだ仮のもの。
-   実物の写真やBlenderで作成予定の回転動画に差し替える前提の、
-   レイアウト確認用プレースホルダー。 */
+   トップの電子ペーパー動画(.taskink-hero-video)は実機の回転動画に
+   差し替え済み。それ以外(スマホ/電子ペーパーの図解)はまだCSSだけで
+   組んだ仮のもので、実物の写真や動画に差し替える前提のプレースホルダー。 */
 
 :root {
   --color-accent: #1d1d1f;
@@ -25,55 +25,32 @@
   text-wrap: balance;
 }
 
-/* 見出し直下の「☑ TaskInk」バッジ。 */
+/* 見出し直下の、アプリアイコン + 「TaskInk」バッジ。 */
 .taskink-badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 8px 18px;
-  border: 1.5px solid var(--color-text);
-  border-radius: 10px;
+  gap: 12px;
   font-weight: 700;
   font-size: 15px;
 }
 
-.taskink-badge .icon {
-  font-size: 16px;
-  line-height: 1;
+.taskink-badge-icon {
+  display: block;
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
 }
 
-/* トップの電子ペーパー本体モックアップ。 */
-.taskink-mock {
-  width: 260px;
-  margin: 48px auto 0;
-  background: #ffffff;
-  border: 2px solid var(--color-text);
-  border-radius: 6px;
-  padding: 16px;
-  text-align: left;
-}
-
-.taskink-mock .mock-title {
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.5;
-  padding-bottom: 8px;
-  margin-bottom: 8px;
-  border-bottom: 1.5px solid var(--color-text);
-}
-
-.taskink-mock .mock-row {
-  display: flex;
-  gap: 10px;
-  font-size: 10.5px;
-  padding: 5px 0;
-  color: var(--color-text-secondary);
-}
-
-.taskink-mock .mock-row .date {
-  flex-shrink: 0;
-  color: var(--color-text);
-  font-variant-numeric: tabular-nums;
+/* トップの電子ペーパー実機動画。動画の背景がページ背景(--color-bg)と
+   同じ白なので、枠や影を付けずページに溶け込ませ、電子ペーパー自体が
+   大きく目立つようにする。 */
+.taskink-hero-video {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 24px auto 0;
 }
 
 /* 「01」「02」…の数字リボン。右端がへこんだ旗のような形。 */
