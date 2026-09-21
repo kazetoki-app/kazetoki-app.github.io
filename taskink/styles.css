@@ -158,3 +158,12 @@
   line-height: 1.9;
   color: var(--color-text-secondary);
 }
+
+/* スマホ幅では、見出し直下のアイコンが相対的に大きく見えすぎるため縮小する。 */
+@media (max-width: 480px) {
+  .taskink-badge-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+  }
+}
